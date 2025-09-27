@@ -1,0 +1,210 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.one {
+  background-color: #F5F5F5;
+}
+
+.main {
+  background-color: #fff;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 14px;
+  margin: 0 5px;
+}
+
+/* Login / Signup */
+.down-20 a:nth-child(1) {
+  border: 2px solid black;
+  background: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 black;
+}
+
+.down-20 a:nth-child(2) {
+  background: #FF6D2C;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 black;
+}
+
+.down-20 a {
+  position: relative;
+  top: 0;
+  /* aligned */
+}
+
+/* Hero section */
+.content {
+  background: #E0F8F2;
+
+
+  padding: 120px 40px 0px 40px;
+  text-align: start;
+}
+
+.content h1,
+.trusted h2,
+.why h2,
+.how h2,
+.post h1,
+.post h3,
+.everything h1,
+.fast h1,
+.how h1,
+.try h1,
+.latest h1 {
+  font-size: 55px;
+  font-weight: 700;
+  line-height: 1.2;
+  font-family: 'Inner', sans-serif;
+}
+
+.favorite {
+  color: #009387;
+  font-family: 'Covered By Your Grace', cursive;
+}
+
+.content p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.btn-main {
+  display: inline-block;
+  background: #FF6D2C;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 3px 3px 0 black;
+}
+
+/* Rating text smaller */
+.rating-text {
+  font-size: 12px;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+/* Overlay image */
+.overlay-img {
+  top: 0;
+  transform: translate(-36%, 5%);
+  width: 100%;
+  max-width: 400px;
+}
+
+.why {
+  background-color: #F3FAFA;
+}
+
+.post p {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 20px;
+}
+
+.post {
+  background-color: #FDF3EA;
+}
+
+.everything p,.footer p,.copy p {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 14px;
+
+}
+
+.everything {
+  background-color: #fff;
+  padding: 80px 40px 80px 40px;
+  text-align: center;
+}
+
+/* Assign different colors using nth-child */
+.box-1 {
+  background: #FDF3EA;
+  border-radius: 12px;
+}
+
+
+.box-2 {
+  background: #E0F8F2;
+  border-radius: 12px;
+}
+
+
+.box-3 {
+  background: #EEECFF;
+  border-radius: 12px;
+}
+
+
+.box-4 {
+  background: #D9F2F7;
+  border-radius: 12px;
+}
+
+
+.box-5 {
+  background: #FAEDED;
+  border-radius: 12px;
+}
+
+
+
+
+.box-6 {
+  background: #F1F1F1;
+  border-radius: 12px;
+}
+
+
+
+
+
+.fast {
+  background-color: #A0CDCD;
+  padding: 100px 40px 100px 40px;
+
+}
+
+.two {
+  background: #FF6D2C;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 black;
+}
+
+.five {
+  border: 2px solid black;
+  color: black;
+  background: white;
+  padding: 12px ;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 black;
+
+}
+.how{
+  background-color: #EEECFF;
+}.try{
+  background-color: #FF6D2C ;
+  color: white;
+}.latest{
+  background-color: #F3FAFA;
+}
